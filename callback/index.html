@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="referrer" content="no-referrer">
+<title>Going back to the app</title>
+<!-- Tesla only accepts a public address to return to. This page passes the
+     one-time sign-in code to the private app. The code is useless without the
+     secret half the app keeps (PKCE). -->
+<p style="font:16px system-ui,sans-serif;padding:24px">Opening the app. If nothing happens, turn Tailscale on and reload this page.</p>
+<script>location.replace("https://hub.tail3ed706.ts.net/fleet/callback" + location.search);</script>
